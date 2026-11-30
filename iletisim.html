@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>İletişim — HTC Concept</title>
+<meta name="description" content="HTC Concept showroom adresi, telefon, çalışma saatleri, harita ve bilgi talep formu. Eğriçam Mah., Mersin.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="İletişim — HTC Concept">
+<meta property="og:description" content="HTC Concept showroom adresi, telefon, çalışma saatleri, harita ve bilgi talep formu. Eğriçam Mah., Mersin.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HTC Concept">
+<meta name="theme-color" content="#f5f0e8">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="iletisim">
+<div id="site-header"></div>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+
+<main id="main">
+  <section class="phead" aria-labelledby="page-title">
+    <div class="wrap phead__grid">
+      <div>
+        <nav class="crumbs" aria-label="Konum"><ol><li><a href="index.html">Ana Sayfa</a></li><li aria-current="page">İletişim</li></ol></nav>
+        <h1 class="phead__title" id="page-title">Showroom’a gelin ya da <em>bize yazın.</em></h1>
+        <p class="phead__lead">Ürünler, renk ve ölçü seçenekleri, numune ya da teknik bilgi için formu doldurun veya arayın. Showroom’umuz Mersin Eğriçam’da.</p>
+        <div class="phead__actions">
+          <a class="btn btn--primary" href="tel:+903243410019"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.7 3.5h2.5l1.5 4.1-2 1.4a11.6 11.6 0 0 0 5.8 5.8l1.4-2 4.1 1.5v2.5a2 2 0 0 1-2.1 2A16.9 16.9 0 0 1 4.7 5.6a2 2 0 0 1 2-2.1Z"/></svg>(0324) 341 00 19</a>
+          <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=E%C4%9Fri%C3%A7am+Mah.+Okan+Merzeci+Bulvar%C4%B1+Vefa+Sitesi+A+Blok+No%3A33-34+Mersin" target="_blank" rel="noopener">Yol tarifi al</a>
+        </div>
+      </div>
+      <figure class="phead__media"><img src="img/ortam/iletisim-hero.jpg" alt="Doğal ışık alan, sade bir oturma köşesi" width="1350" height="584"></figure>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-label="Bilgi talep formu ve iletişim bilgileri">
+    <div class="wrap contact">
+
+      <div id="form">
+        <div class="formcard" id="formcard">
+          <p class="shead__num"><b>01</b>Bilgi talep formu</p>
+          <h2 class="formcard__title">Size nasıl yardımcı olabiliriz?</h2>
+          <p class="formcard__lead">Formu gönderdiğinizde sizi arayarak ya da e-postayla dönüş yaparız. <span class="req">*</span> ile işaretli alanlar zorunludur.</p>
+
+          <form class="form" id="infoform" novalidate>
+            <p class="form-error-summary" id="err-summary" role="alert" hidden></p>
+
+            <div class="prefill" id="prefill" hidden></div>
+
+            <div class="field" data-f="name">
+              <label for="f-name">Ad Soyad <span class="req">*</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+              <span class="field__err" id="e-name">Lütfen adınızı ve soyadınızı yazın.</span>
+            </div>
+            <div class="field" data-f="phone">
+              <label for="f-phone">Telefon <span class="req">*</span></label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required aria-describedby="e-phone">
+              <span class="field__err" id="e-phone">Lütfen en az 10 haneli bir telefon numarası yazın.</span>
+            </div>
+            <div class="field field--full" data-f="email">
+              <label for="f-email">E-posta <small>(isteğe bağlı)</small></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" placeholder="ornek@eposta.com" aria-describedby="e-email">
+              <span class="field__err" id="e-email">E-posta adresi geçerli görünmüyor.</span>
+            </div>
+            <div class="field field--full" data-f="product">
+              <label for="f-product">İlgilendiğiniz ürün <small>(isteğe bağlı)</small></label>
+              <input id="f-product" name="product" type="text" placeholder="Ör. Lavabo bataryası, mat siyah">
+            </div>
+            <div class="field field--full" data-f="message">
+              <label for="f-message">Mesajınız <span class="req">*</span></label>
+              <textarea id="f-message" name="message" required aria-describedby="e-message" placeholder="Hangi ürünle, hangi ölçü ya da renkle ilgilendiğinizi kısaca yazabilirsiniz."></textarea>
+              <span class="field__err" id="e-message">Lütfen kısa bir mesaj yazın.</span>
+            </div>
+            <div class="field field--full" data-f="kvkk">
+              <label class="check" for="f-kvkk"><input id="f-kvkk" name="kvkk" type="checkbox" required aria-describedby="e-kvkk"><span>Kişisel verilerimin, bilgi talebime dönüş yapılması amacıyla 6698 sayılı KVKK kapsamında işlenmesini kabul ediyorum. <span class="req">*</span></span></label>
+              <span class="field__err" id="e-kvkk">Devam etmek için onay kutusunu işaretleyin.</span>
+            </div>
+
+            <div class="form__foot">
+              <button class="btn btn--primary" type="submit">Bilgi talebini gönder<svg class="i i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></button>
+              <span class="demo-note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.2"/></svg>Demo form — gönderim bağlı değil</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="success" id="success" hidden tabindex="-1">
+          <span class="success__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span>
+          <h2 id="success-title">Teşekkürler, talebiniz alındı.</h2>
+          <p id="success-txt">En kısa sürede sizinle iletişime geçeceğiz.</p>
+          <p><small>Not: Bu bir demo formdur; bilgiler herhangi bir yere gönderilmedi.</small></p>
+          <button class="btn btn--light" type="button" id="again">Yeni bir talep oluştur</button>
+        </div>
+      </div>
+
+      <aside class="cinfo" aria-label="İletişim bilgileri">
+        <div class="cinfo__item">
+          <span class="cinfo__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.7 3.5h2.5l1.5 4.1-2 1.4a11.6 11.6 0 0 0 5.8 5.8l1.4-2 4.1 1.5v2.5a2 2 0 0 1-2.1 2A16.9 16.9 0 0 1 4.7 5.6a2 2 0 0 1 2-2.1Z"/></svg></span>
+          <div><h3>Telefon</h3><p><a class="cinfo__big" href="tel:+903243410019">(0324) 341 00 19</a></p></div>
+        </div>
+        <div class="cinfo__item">
+          <span class="cinfo__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></span>
+          <div><h3>Adres</h3><p>Eğriçam Mah. Okan Merzeci Bulvarı<br>Vefa Sitesi A Blok No:33-34, Mersin</p>
+            <p class="cinfo__links"><a href="https://www.google.com/maps/search/?api=1&amp;query=E%C4%9Fri%C3%A7am+Mah.+Okan+Merzeci+Bulvar%C4%B1+Vefa+Sitesi+A+Blok+No%3A33-34+Mersin" target="_blank" rel="noopener">Yol tarifi al</a></p></div>
+        </div>
+        <div class="cinfo__item">
+          <span class="cinfo__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+          <div><h3>Çalışma saatleri</h3><dl class="hours"><dt>Pazartesi – Cumartesi</dt><dd>09:00 – 19:00</dd><dt>Pazar</dt><dd>Kapalı</dd></dl></div>
+        </div>
+        <div class="cinfo__item">
+          <span class="cinfo__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.1 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.1-3.6-8.5S9.6 5.8 12 3.5Z"/></svg></span>
+          <div><h3>Web &amp; sosyal medya</h3><p>htcconcept.com</p><p class="cinfo__links"><a href="#">Facebook</a></p></div>
+        </div>
+        <figure class="map">
+          <iframe title="HTC Concept showroom konumu — harita" src="https://maps.google.com/maps?q=E%C4%9Fri%C3%A7am+Mah.+Okan+Merzeci+Bulvar%C4%B1+Vefa+Sitesi+A+Blok+Mersin&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </figure>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--sand" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <header>
+        <p class="shead__num"><b>02</b>Sık sorulan sorular</p>
+        <h2 class="shead__title" id="faq-title">Merak edilenler</h2>
+        <p class="faq__lead">Aradığınız yanıt burada yoksa bizi arayın; memnuniyetle yardımcı oluruz.</p>
+      </header>
+      <div class="faq__list">
+        <details>
+          <summary>Siteden ürün satın alabilir miyim?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <p>Hayır. Bu site dijital bir katalogdur; online satış yapılmaz. Ürünleri inceleyip bilgi almak için bizi arayabilir, formu doldurabilir ya da showroom’umuza uğrayabilirsiniz.</p>
+        </details>
+        <details>
+          <summary>Katalogdaki her ürünü showroom’da görebilir miyim?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <p>Showroom’da geniş bir ürün yelpazesi sergileniyor; ancak her ürünün her rengi ve ölçüsü sergide olmayabilir. Belirli bir ürünü görmek istiyorsanız gelmeden önce aramanızı öneririz.</p>
+        </details>
+        <details>
+          <summary>Fiyat ve stok bilgisini nasıl öğrenebilirim?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <p>Fiyat ve stok durumu ürüne, ebata ve miktara göre değişir. Güncel bilgiyi telefonla ya da showroom’da paylaşıyoruz.</p>
+        </details>
+        <details>
+          <summary>Mimar ve proje firmalarına destek veriyor musunuz?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <p>Evet. Projenize uygun ürün seçkisi, numune ve teknik bilgi konusunda yardımcı oluyoruz.</p>
+        </details>
+        <details>
+          <summary>Showroom’a gelmek için randevu gerekli mi?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <p>Hayır, çalışma saatleri içinde uğrayabilirsiniz. Size ayrılmış bir görüşme isterseniz önceden aramanız yeterli.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HTC Concept — Banyo &amp; Seramik Showroom, Mersin</title>
+<meta name="description" content="HTC Concept, 2005'ten beri Mersin'de seramik karo, vitrifiye, armatür, duş sistemleri, küvet, banyo mobilyası ve aksesuar sunan yetkili bayi. Dijital ürün kataloğu ve ilham galerisi.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="HTC Concept — Banyo &amp; Seramik Showroom, Mersin">
+<meta property="og:description" content="2005'ten beri Mersin'de banyo ve seramik: karo, vitrifiye, armatür, duş, küvet, mobilya ve aksesuar. Dijital ürün kataloğu.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="HTC Concept">
+<meta name="theme-color" content="#f5f0e8">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<div id="site-header"></div>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+
+<main id="main">
+
+  <!-- Giriş -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="kicker">Mersin · 2005’ten beri · Yetkili bayi</p>
+        <h1 class="hero__title" id="hero-title">Banyoda doğal, kalıcı ve <em>güzel</em> olan.</h1>
+        <p class="hero__lead">Seramik karodan vitrifiyeye, armatürden banyo mobilyasına: banyonun tamamı tek showroom’da. Ürünleri katalogda inceleyin, Mersin’de yakından görün.</p>
+
+        <div class="hsearch" id="hsearch">
+          <form class="hsearch__form" role="search" action="urunler.html" method="get">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <label class="vh" for="hq">Ürün, seri veya ürün kodu ara</label>
+            <input id="hq" name="q" type="search" placeholder="Ürün, seri veya ürün kodu ara…" autocomplete="off" enterkeyhint="search">
+            <button class="btn btn--primary hsearch__btn" type="submit">Ara</button>
+          </form>
+          <div class="sresults sresults--drop" id="hq-out" hidden></div>
+        </div>
+        <div class="quick">
+          <span class="quick__label">Hızlı erişim</span>
+          <ul class="quick__list" id="quick"></ul>
+        </div>
+
+        <ul class="hero__facts">
+          <li><strong data-stat="cats">8</strong>ürün kategorisi</li>
+          <li><strong data-stat="products">—</strong>katalogdaki ürün</li>
+          <li><strong>2005</strong>yılından beri Mersin’de</li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <figure class="hero__big">
+          <img src="img/ortam/hero-3.jpg" alt="Sıcak tonlarda, yuvarlak aynalı ve asma dolaplı ferah bir banyo" width="1800" height="900" fetchpriority="high">
+        </figure>
+        <p class="hero__caption"><span>Görsel 01</span> Sıcak ışık, sakin yüzeyler.</p>
+        <div id="hero-card"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 · Koleksiyonlar -->
+  <section class="section section--tight" id="koleksiyonlar" aria-labelledby="kol-title">
+    <div class="wrap">
+      <header class="shead reveal">
+        <p class="shead__num"><b>01</b>Koleksiyonlar</p>
+        <h2 class="shead__title" id="kol-title">Banyonun tamamı, <em>kategori kategori</em>.</h2>
+        <div class="shead__aside"><a class="link-arrow" href="urunler.html" data-all>Tüm ürünler <svg class="i i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></a></div>
+      </header>
+      <div class="cats" id="cats"></div>
+    </div>
+  </section>
+
+  <!-- 02 · Öne çıkanlar -->
+  <section class="section section--paper" id="one-cikanlar" aria-labelledby="feat-title">
+    <div class="wrap">
+      <header class="shead reveal">
+        <p class="shead__num"><b>02</b>Öne çıkanlar</p>
+        <h2 class="shead__title" id="feat-title">Katalogdan bir <em>seçki</em></h2>
+        <div class="shead__aside">
+          <a class="link-arrow" href="urunler.html" data-all>Tüm ürünler <svg class="i i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></a>
+          <div class="cnav">
+            <button type="button" id="feat-prev" aria-label="Önceki ürünler" aria-controls="featured"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6"/></svg></button>
+            <button type="button" id="feat-next" aria-label="Sonraki ürünler" aria-controls="featured"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </header>
+      <div class="carousel" id="featured" tabindex="0" role="region" aria-label="Öne çıkan ürünler (yatay kaydırılabilir)"></div>
+      <div class="recent" id="recent" hidden></div>
+    </div>
+  </section>
+
+  <!-- 03 · İlham galerisi -->
+  <section class="section section--ink" id="ilham" aria-labelledby="ilham-title">
+    <div class="wrap">
+      <header class="shead shead--light reveal">
+        <p class="shead__num"><b>03</b>İlham galerisi</p>
+        <h2 class="shead__title" id="ilham-title">Katalogdaki ürünler, <em>bir banyo düzeninde</em>.</h2>
+        <p class="shead__lead">Lavabodan bataryaya, karodan küvete: ürünlerin mekânda nasıl durduğunu gösteren bir seçki. Görsele tıklayarak büyütün, ürünün sayfasına geçin.</p>
+        <div class="shead__aside"><a class="link-arrow link-arrow--light" href="ilham.html" data-gal>Galeriyi aç <svg class="i i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></a></div>
+      </header>
+      <div class="spread" id="spread"></div>
+      <p class="spread__more"><a class="btn btn--outline-light" href="ilham.html" data-gal>Galeriyi aç <svg class="i i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></a></p>
+    </div>
+  </section>
+
+  <!-- 04 · Popüler seriler -->
+  <section class="section" id="seriler" aria-labelledby="ser-title">
+    <div class="wrap">
+      <header class="shead reveal">
+        <p class="shead__num"><b>04</b>Seriler</p>
+        <h2 class="shead__title" id="ser-title">Popüler <em>seriler</em></h2>
+        <p class="shead__lead">Aynı tasarım dilini paylaşan ürün aileleri. Bir seri seçin; lavabodan bataryaya, aksesuardan mobilyaya birbiriyle uyumlu ürünleri birlikte görün.</p>
+      </header>
+      <div class="series" id="series"></div>
+    </div>
+  </section>
+
+  <!-- Tam genişlik görsel -->
+  <section class="bleed" aria-label="Malzeme ve ışık">
+    <img class="bleed__img" src="img/ortam/hero-1.jpg" alt="Gün ışığı alan, taş zeminli ve gömme küvetli sakin bir banyo" loading="lazy" decoding="async" width="1350" height="584">
+    <div class="wrap bleed__in">
+      <div class="bleed__card reveal">
+        <p class="kicker">Malzeme ve ışık</p>
+        <p class="bleed__q">Taş, ahşap, su ve gün ışığı. İyi bir banyo, <em>doğru malzemelerin sakin uyumuyla</em> başlar.</p>
+        <a class="link-arrow" href="urunler.html#karo">Seramik karolara göz atın <svg class="i i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · Kombinler -->
+  <section class="section section--sand" id="kombinler" aria-labelledby="look-title">
+    <div class="wrap">
+      <header class="shead reveal">
+        <p class="shead__num"><b>05</b>Kombinler</p>
+        <h2 class="shead__title" id="look-title">Birlikte düşünülmüş <em>üç görünüm</em></h2>
+        <p class="shead__lead">Aynı banyoda yan yana iyi duran ürünler, renk ve kaplamalarıyla bir arada.</p>
+        <div class="shead__aside"><a class="link-arrow" href="ilham.html#kombinler">Kombinleri incele <svg class="i i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg></a></div>
+      </header>
+      <div class="kgrid" id="kgrid"></div>
+    </div>
+  </section>
+
+  <!-- 06 · Nasıl çalışıyoruz -->
+  <section class="section section--paper" id="nasil" aria-labelledby="how-title">
+    <div class="wrap">
+      <header class="shead reveal">
+        <p class="shead__num"><b>06</b>Nasıl çalışıyoruz</p>
+        <h2 class="shead__title" id="how-title">Seçim, acele etmeden ve <em>birlikte</em>.</h2>
+      </header>
+      <ol class="steps reveal">
+        <li class="step">
+          <span class="step__n">01</span>
+          <h3>Showroom’da tanışalım</h3>
+          <p>Ürünleri yakından görün, yüzeylere dokunun, renk ve kaplamaları yan yana karşılaştırın.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">02</span>
+          <h3>İhtiyacı birlikte netleştirelim</h3>
+          <p>Mekânı, ölçüleri ve beklentinizi konuşalım; katalogdaki seçenekleri birlikte daraltalım.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">03</span>
+          <h3>Numune ve teknik bilgiyle karar verelim</h3>
+          <p>Ölçü, montaj tipi ve kaplama gibi teknik bilgileri ve numuneleri inceleyerek kararınızı verin.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 07 · Ziyaret -->
+  <div data-render="visit" data-num="07"></div>
+
+</main>
+
+<div id="site-footer"></div>
+<script src="js/home.js"></script>
+</body>
+</html>
